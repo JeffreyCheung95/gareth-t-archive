@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 15:04 UTC",
+  "updated_at": "2026-12-03 17:13 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -337,7 +337,7 @@
         {
           "num": 1,
           "name": "winners",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/08/06/01080699-9871-d1f7-6f52-f2fdb096d040/mzaf_12829589810381062427.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -367,7 +367,7 @@
         {
           "num": 1,
           "name": "去北極忘記你",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/24/01/c9240170-4765-fe26-323a-00ada2572f1f/mzaf_4539185426807983885.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -487,7 +487,7 @@
         {
           "num": 1,
           "name": "笑住喊",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/1a/49/651a499c-5952-509c-308a-3c94d4d414c4/mzaf_2182797716260091848.plus.aac.p.m4a"
         }
       ]
     },
@@ -842,7 +842,7 @@
         {
           "num": 1,
           "name": "Benjamin Franklin",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/37/3e/0d/373e0d42-f252-4506-fd5e-5992d70f318d/mzaf_7500586136467652375.plus.aac.p.m4a"
         }
       ]
     },
