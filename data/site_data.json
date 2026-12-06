@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 02:31 UTC",
+  "updated_at": "2026-12-06 03:39 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -587,7 +587,7 @@
         {
           "num": 1,
           "name": "december",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/f6/ac/7bf6ac92-f33b-8de1-dcea-cca7caaf768e/mzaf_16878592112666328771.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
