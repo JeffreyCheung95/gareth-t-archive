@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 06:49 UTC",
+  "updated_at": "2026-12-07 08:35 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -472,7 +472,7 @@
         {
           "num": 1,
           "name": "孤單",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/5c/ed/fd5cedac-71d1-1373-26a3-c0140adb2b2c/mzaf_11385803688255803501.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -14952,6 +14952,12 @@
   ],
   "news": [
     {
+      "title": "AlipayHK推年終聖誕三重賞$1搶湯令山/容祖兒/BABYMONSTER演唱會門票- 優惠券 - dotdotnews",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yeXlaY2tRRmN3LTdBQTVRMVVub1hNX1FXV1pxaE1xR3g5QV9QZndlVENlTWJkcklreGsyWHZqQ2RBTVduUjhrMGk5TFc2NExVQXp6c3lFckZudGhHTGRoUmh3S1RmUDBqR1dSa0FLYl9aNHpXMUp0Uldn?oc=5",
+      "source": "dotdotnews",
+      "date": "2026-12-07"
+    },
+    {
       "title": "Gareth.T湯令山演唱會2027香港｜門票抽籤詳情+購票連結+座位表 - 香港01",
       "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPVjhXbHhlQ2ZNRjQ4cV9BMlpESklDNVFGT2lFa21IY3ZRcEYwbGNxLWVaaXJ2ajFhVDNWRGNsMVdXR2UzN2xSVDdWQ1VBWS1SRjFsbl9vYmYwQXdoTU9JdHhqYUR1OXM0NGluUFhiZXcyRDN3SER6YS1TZDlTY1JpdmZqejI2MWJzMllxUUVBbnhSWkdTZmV2S1cteHlaWXpjN0d1N0c2TVJWajhiWE1EWnVkOVhxd0RjNWtzMFg4cTZCbGJpaVNEeUZUQ3NaMjdDVWhVLS1HR0RKNzR1R3BuQWFCSzhLX2RsNWkzMURZT3NoeEo4cGVaRkhDak0tSUtHUFQ1Z0pJVVk4SnBlSldGYTZHajFxVlRLQWZtUExkd1lIWVRmcHV2cHh1VDdxWkE4SmlKaVdBZW1seFZVYWVGRVllcEdoZmZhSnJZTUNkV1k2LTN2ekppbzBWTGQwYW8zU3V5SWxrSzJ6Yl9WNDYyVS1wU0hmWmM3MlE?oc=5",
       "source": "香港01",
@@ -15183,12 +15189,6 @@
       "title": "Gareth.T湯令山宣布紅館處男騷 2027年1月連開四場「Coliseum」演唱會 - Singtaousa",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWlFVWNYc2VYWS1Wajhwd183azFGRnJwNmtHSElFMV9JQ0dtRm11cFpDeG5qV3ItYW5uSEFNM3h1X2t2WUFWOUZSOFAxTUdaR3JWdlI3NkxkVXJ2NG9sNWxNWGNGUHU2b3ZTQjhhZGhKeUliWlg0RDFBWlVJN0U0S2pKQmxMOGQzbkRDN0RGVWUxdVBEY1ZLTA?oc=5",
       "source": "Singtaousa",
-      "date": "2026-10-23"
-    },
-    {
-      "title": "湯令山紅館演唱會2027｜Gareth.T一月紅館連開4場恒生卡優先訂票/Trip.com率先發售/票價/日期 - 星島頭條",
-      "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPMTBTMERRTmRVWVBPQzBqM3MtaHRTMVQ5TXpZV0tuMWVLUWR4bUFsanlEY0RZQXdlMlBVNDVrZDM3U1hqODMyUGdWUVRpekpUZHFyVGtJNU9MallDTUVTNEE1SjhQN0RBclFMbzJ1X3E4Q0hsUE1sT0JBY0xRMmtKVG1JTzBKcWhwWHpwalV0cENCWVFJbl9Kc3FoaUpocHdtdHpYN203YUFPYzAzQWd4WkFXZWhJWGw5WnhxMG5yLUQ0UU5TZkZFU1FSYXFxOXdOa0pnNTRMWWNaT0JxTENIWFU1VklCWkVLd3UtdE9GRVhYQy12aklOYmp5bVNxd3ducDluTjZ0V0ItdTdnVnBMd2pnR2drSDVRWHZ2UkhVMFFLOW01TmtrWnlRX0laeDlzUzNEUnZzTTFpZERXVjZFRndXMGlRLTdQQ21kb1VrU3pOa3EyYjBmQ0xWSzktVGlYWlBvLXpDN3NoZl9uX0R4aUJ1Z1AydC1HQUpDRFQ0bV94Y083Z1ZPRjF3ZlQzRjlFeVhCZEs1clJXR2VqOU10bXFjUEpvZjZQaEM4cVRndmt6Y1MxVzJmM0NhZ3VRMEtldHZDNjRtUERELWktd09abEVWbDZoejJuMFdOeQ?oc=5",
-      "source": "星島頭條",
       "date": "2026-10-23"
     }
   ],
