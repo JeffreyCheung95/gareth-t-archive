@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 20:47 UTC",
+  "updated_at": "2026-12-08 21:48 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -307,22 +307,22 @@
         {
           "num": 1,
           "name": "去北極忘記你",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/7b/ec/a47becec-a696-0b95-4c20-bc26b86a77bc/mzaf_12123429333041317694.plus.aac.p.m4a"
+          "preview": null
         },
         {
           "num": 2,
           "name": "dishonesty",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/b9/33/37b933e2-f0e8-80c5-a3b6-72399595b469/mzaf_16528064480809329500.plus.aac.p.m4a"
+          "preview": null
         },
         {
           "num": 3,
           "name": "winners",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/ea/c7/6ceac745-df45-8bc8-4b6d-9577a973b770/mzaf_13272030928943954067.plus.aac.p.m4a"
+          "preview": null
         },
         {
           "num": 4,
           "name": "camo",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/f7/d7/41f7d74f-52da-4434-7712-965734160b72/mzaf_9896206919056192205.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -427,7 +427,7 @@
         {
           "num": 1,
           "name": "let me know",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/45/45/f44545f8-2eca-d8fe-39de-e5c9460fa4bb/mzaf_13606239697490589254.plus.aac.p.m4a"
         }
       ]
     },
