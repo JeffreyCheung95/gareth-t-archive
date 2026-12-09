@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:48 UTC",
+  "updated_at": "2026-12-09 14:49 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -227,7 +227,7 @@
         {
           "num": 1,
           "name": "顏色",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/91/77/a19177d9-9a46-bea1-b130-8d7801b1b226/mzaf_14147622845619196012.plus.aac.p.m4a"
         }
       ]
     },
@@ -502,7 +502,7 @@
         {
           "num": 1,
           "name": "buzz cut",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/84/91/73849130-0d11-13be-79f2-f0fd77e97e90/mzaf_7553698899099461270.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -692,7 +692,7 @@
         {
           "num": 1,
           "name": "Whole World",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/bf/99/84bf9908-70dd-6d64-d6d2-3136df0f43ec/mzaf_6188737915351834463.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -793,7 +793,13 @@
       "date": "2020-05-15",
       "cover": "./covers/cover_1506792239.jpg",
       "filename": "GarethT_2020-05-15_Shining.jpg",
-      "tracks": []
+      "tracks": [
+        {
+          "num": 1,
+          "name": "Shining",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/06/f5/7306f52f-7637-8774-a813-67bd1bdf22b1/mzaf_2145014265484190986.plus.aac.p.m4a"
+        }
+      ]
     },
     {
       "id": "1507747809",
@@ -881,7 +887,7 @@
         {
           "num": 1,
           "name": "Crush (feat. Kelsey Kuan)",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a8/3c/0a/a83c0a24-eb02-fce7-7735-7ecaf2d64373/mzaf_16193186643827503389.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
