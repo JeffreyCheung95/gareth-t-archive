@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 09:14 UTC",
+  "updated_at": "2026-12-09 11:03 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -427,7 +427,7 @@
         {
           "num": 1,
           "name": "let me know",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/45/45/f44545f8-2eca-d8fe-39de-e5c9460fa4bb/mzaf_13606239697490589254.plus.aac.p.m4a"
         }
       ]
     },
@@ -572,7 +572,7 @@
         {
           "num": 1,
           "name": "dinner in bed",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/07/69/630769aa-027f-94ca-0466-120193ceb25c/mzaf_14749777193700120986.plus.aac.p.m4a"
         }
       ]
     },
@@ -14952,6 +14952,12 @@
   ],
   "news": [
     {
+      "title": "Google香港熱搜歌詞｜竟有三首舊歌入十大 湯令山最多歌上榜 - 香港01",
+      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQYmpLVjM5NWQya3czZzUzbXpiSnBaSExDTUlwd09oZXB1QzVwV29ubndaay1RcVVfOTdQZUNNTmVKMS1KSzlQOE4ycmJmYmFEQldDQk5Ldmx0NVUwRUJSS0dQM2tOMFFLVmZLTlpNUlo3eVAwOTQ5bDQ2MjRvRWtKLU8yOTh5YWZyVFIxWUE0ODFzRlY4Q2EyVW9DVzhZNFd2ZmdwRlZ5YkVtaEdOWGhRRG1lM0t5Vk1fVk5lbTd0T1hVemdlLXVKYktWSVlsUlBqZ3NTU3RvaHEzSmNaa2ZqdkZvSGNLN0p1blEtcXpUVUlYdTlLeTJqeWktNThyR2liZnVJMUlHakJhdkZZSHpnWGVaM1dqOS1xTU9Ycmw1dVBYNDhtdTUxV1JwcmNJWEEyWmJ4WnBJdWtjVnFERFkzOGJ3bEYxbHpOUmEtSU0xMXp3SlgwZkpJVGttUzBPV2tBSEhYdV9vakg4UmZqS290cExpTGZvU3lULUZFZ1hiZEZTaE9QWFBhQg?oc=5",
+      "source": "香港01",
+      "date": "2026-12-09"
+    },
+    {
       "title": "AlipayHK推年終聖誕三重賞$1搶湯令山/容祖兒/BABYMONSTER演唱會門票- 優惠券 - dotdotnews",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yeXlaY2tRRmN3LTdBQTVRMVVub1hNX1FXV1pxaE1xR3g5QV9QZndlVENlTWJkcklreGsyWHZqQ2RBTVduUjhrMGk5TFc2NExVQXp6c3lFckZudGhHTGRoUmh3S1RmUDBqR1dSa0FLYl9aNHpXMUp0Uldn?oc=5",
       "source": "dotdotnews",
@@ -15183,12 +15189,6 @@
       "title": "Gareth.T湯令山首度進軍紅館舉辦個唱 強勢宣布連唱四晚絕不加場 - 香港01",
       "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQQWFfcTNDRm1QWDlCaDdicmdaa2tQc2RCRXpFVGlsZ002R0p2VWFpQ25lZDFvMV9xQXU4VmFjdzBXZTh4S0xINEQ4SER5Wkk4enZDVEZ5aEpxbUhaRmE4MUgyOHp0UjVBY2JGSk5IU2FqYzlOUkRrYlgxNlIwSWR0RmphMjVheXB1QlhTanBJYzVnUUUxYzllaFZZTnM1cm5OUkpabVZyWmp1U1ZqTUFocnlDczRveVpLdHpqUjR4amRacFNnQlRRWTJoal9jdlBjZG9sYi1OcmNYZTZjVDRwYjBnM3IzY05FanNmWWo3a09sdHhnSU1xbXN4SHNHNWd2eHZMb3NHNGxJUXJ0aTdUSHNQSU9HVGVTYmpybG9PSGdteGN0c2xYTjE1aDl5TlhOVWZkcTNZRXdERVVpcmRoQktkTmRoeXF2WjlkU1pUNGxyaHVOZkFQd3Ywc3hPcHBONVEzbjI4T0U4ZU96UG52VGMzekJ6Q25uV3VlRkV4MFJTS1ktRzFTb1lLSE4wdU41R0VmRzE0blB0RkdQRHFSRFlR?oc=5",
       "source": "香港01",
-      "date": "2026-10-24"
-    },
-    {
-      "title": "湯令山拍演唱會海報 扮雕像曬肌 - 20261024 - 娛樂 - 明報新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNU21PYWljVkFoRUZuZlUtenphNHdvX1RlS1VSaGNiY0VILWI1OU96aFNNZTdSeUNGX0pNTFE4cVRDQlR2TDQ2MG5kVW5qcHlncjZWbmxWTkhlSXUxX0lOaHpiWGJmT2dzUDhNRTFwM09EODFhbGJhamsxQllQYmJ4dTRPbVFJS1BDblVMVXRzMWpxZ0xTNnQtNnZtRnR6bndvckp4UllTNjlqeldfUnFDazFyY2tYODJST3prM1VuNl9HVUxXRGRJS0lqMEJvSXU5c1ktdkloUGk5cHpCUThHME56eVJBeTFlQkVtdVBRZmt5VEtjVnpFcWVuZElZd3lyZjM0TjByRFVOQk1ZTXZ3dEUxYlVSZWFPajk2cTVrX2xkRm9kOEkwNWxnOTBTVzRndkxoMUQtNEM?oc=5",
-      "source": "明報新聞網",
       "date": "2026-10-24"
     }
   ],
