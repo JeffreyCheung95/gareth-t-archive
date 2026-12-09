@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 07:10 UTC",
+  "updated_at": "2026-12-09 09:14 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -227,7 +227,7 @@
         {
           "num": 1,
           "name": "顏色",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/91/77/a19177d9-9a46-bea1-b130-8d7801b1b226/mzaf_14147622845619196012.plus.aac.p.m4a"
         }
       ]
     },
@@ -427,7 +427,7 @@
         {
           "num": 1,
           "name": "let me know",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/45/45/f44545f8-2eca-d8fe-39de-e5c9460fa4bb/mzaf_13606239697490589254.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -572,7 +572,7 @@
         {
           "num": 1,
           "name": "dinner in bed",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/07/69/630769aa-027f-94ca-0466-120193ceb25c/mzaf_14749777193700120986.plus.aac.p.m4a"
+          "preview": null
         }
       ]
     },
@@ -793,7 +793,13 @@
       "date": "2020-05-15",
       "cover": "./covers/cover_1506792239.jpg",
       "filename": "GarethT_2020-05-15_Shining.jpg",
-      "tracks": []
+      "tracks": [
+        {
+          "num": 1,
+          "name": "Shining",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/06/f5/7306f52f-7637-8774-a813-67bd1bdf22b1/mzaf_2145014265484190986.plus.aac.p.m4a"
+        }
+      ]
     },
     {
       "id": "1507747809",
