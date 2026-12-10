@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:42 UTC",
+  "updated_at": "2026-12-10 09:48 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -502,7 +502,7 @@
         {
           "num": 1,
           "name": "buzz cut",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/84/91/73849130-0d11-13be-79f2-f0fd77e97e90/mzaf_7553698899099461270.plus.aac.p.m4a"
         }
       ]
     },
@@ -692,7 +692,7 @@
         {
           "num": 1,
           "name": "Whole World",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/bf/99/84bf9908-70dd-6d64-d6d2-3136df0f43ec/mzaf_6188737915351834463.plus.aac.p.m4a"
         }
       ]
     },
@@ -887,7 +887,7 @@
         {
           "num": 1,
           "name": "Crush (feat. Kelsey Kuan)",
-          "preview": null
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a8/3c/0a/a83c0a24-eb02-fce7-7735-7ecaf2d64373/mzaf_16193186643827503389.plus.aac.p.m4a"
         }
       ]
     },
