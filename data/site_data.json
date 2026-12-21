@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 22:20 UTC",
+  "updated_at": "2026-12-21 23:04 UTC",
   "releases": [
     {
       "id": "6836248204",
@@ -673,13 +673,7 @@
       "date": "2021-02-18",
       "cover": "./covers/cover_1659439735.jpg",
       "filename": "GarethT_2021-02-18_WholeWorld.jpg",
-      "tracks": [
-        {
-          "num": 1,
-          "name": "Whole World",
-          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/5d/cf/db/5dcfdbec-e7eb-a9fe-15a8-76708b5abeba/mzaf_11641976203799037242.plus.aac.p.m4a"
-        }
-      ]
+      "tracks": []
     },
     {
       "id": "6836320075",
