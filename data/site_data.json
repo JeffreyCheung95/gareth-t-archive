@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-29 13:26 UTC",
+  "updated_at": "2026-12-29 20:55 UTC",
   "releases": [
+    {
+      "id": "6849448723",
+      "title": "03",
+      "type": "Album",
+      "date": "2026-12-30",
+      "cover": "./covers/cover_6849448723.jpg",
+      "filename": "GarethT_2026-12-30_03.jpg",
+      "tracks": [
+        {
+          "num": 1,
+          "name": "我只懂",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/20/88/0b208863-2794-26e4-b9cb-bbe4a42cc79b/mzaf_1972300849075717442.plus.aac.p.m4a"
+        },
+        {
+          "num": 2,
+          "name": "always",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/ec/c5/55ecc5fc-c8ae-b370-7a38-f78afbf09c86/mzaf_3003275181054355237.plus.aac.p.m4a"
+        },
+        {
+          "num": 3,
+          "name": "心動一半",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/d9/1e/19d91e5a-4023-b5c4-0ccb-e08ca3a1f5a1/mzaf_240826973270848263.plus.aac.p.m4a"
+        },
+        {
+          "num": 4,
+          "name": "玻璃",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/be/c3/b9bec319-a6b3-7a64-f992-c25cb2635cd6/mzaf_394702377314164676.plus.aac.p.m4a"
+        },
+        {
+          "num": 5,
+          "name": "跟悲傷結了帳",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/13/87/571387b9-9150-1ec7-13ce-80325a7661d0/mzaf_7338752790596211089.plus.aac.p.m4a"
+        },
+        {
+          "num": 6,
+          "name": "顏色",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/50/30/905030b3-f964-79ab-30c9-9037c9b72021/mzaf_3129758478819636533.plus.aac.p.m4a"
+        },
+        {
+          "num": 7,
+          "name": "淺粉紅 baby pink",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/e2/b8/17e2b8df-b370-bf3e-bd2c-ca03ce581882/mzaf_9408807305696788171.plus.aac.p.m4a"
+        },
+        {
+          "num": 8,
+          "name": "淺粉紅 pale pink",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/76/a8/e276a851-4006-8b5a-20b2-8434a2a3e549/mzaf_14166912940515271067.plus.aac.p.m4a"
+        },
+        {
+          "num": 9,
+          "name": "還沒顧好我自己,怎樣好好照顧妳",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/31/6e/d5316e21-1936-fa72-beab-ae97e75ec682/mzaf_3081049656066148670.plus.aac.p.m4a"
+        },
+        {
+          "num": 10,
+          "name": "heal",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/00/ba/0b00bac7-65cf-d1fd-9d30-fce257d70b5d/mzaf_8133258605416575566.plus.aac.p.m4a"
+        },
+        {
+          "num": 11,
+          "name": "16th notes",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/86/8d/da868d61-d8d0-fe35-5883-536ef395ad4e/mzaf_15530763664363082609.plus.aac.p.m4a"
+        },
+        {
+          "num": 12,
+          "name": "top of the mountain",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/36/d5/f436d5a1-f17c-6032-462e-743d36e89e29/mzaf_9542069746243321766.plus.aac.p.m4a"
+        },
+        {
+          "num": 13,
+          "name": "tunnel vision",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/7e/22/437e22eb-52e9-8b8d-21e8-61a2528cec45/mzaf_17141951876833022503.plus.aac.p.m4a"
+        }
+      ]
+    },
     {
       "id": "6836248204",
       "title": "心動一半",
@@ -15054,6 +15129,12 @@
       "date": "2026-12-28"
     },
     {
+      "title": "湯令山新城後台向Do姐道歉 認遭公司訓話 網民估叱咤已冇佢份 - New Monday",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVl9STE4waEJaU3I3aG5GZ2I5Y292UmNJTmplVGhWN2N3X1VjNFdaMVFZRjk2cG5LeDlUaUZfZEtaZFV6RlRQU2hkWXAweDIxM2Z5LS1mc3d5emVTLW9ucFdtU3ZGTDV3NmJoOFBMUkhIaXZjTnFJenNOSUwwdmVMVDJIVjhUTmNIeVFDeEotbWk3RGxaTEVzbjl0ZW92VEpWeFZLTVhTUHZaaEd6SVBWNXVSS0hISnJSaUp3?oc=5",
+      "source": "New Monday",
+      "date": "2026-12-28"
+    },
+    {
       "title": "新城勁爆頒獎禮2026｜羅志祥空降會展 任表演嘉賓頒獎予湯令山 - am730",
       "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZVR6d29DRVRzd05nYnBFOUVZS3JPLTBlbzJHNjJ4Y2x3S2h4WVNOamZaeEMtQWplZGNMb1ZycUJMWG1RZ3BpbElZc0ppVEROZWJBdC1GaFlsWU04R3Jsb1FYck9MRVlfeVpndXlPODM2N0NDMkdDQkN2V1haZmVSUlczRWYtOE9Zd3llSy0xQUgwbXZTblVsU3k3LVZXWDBqZXZyWG5pUmhva010ZHJoTE9qdHZwV2poWWRqSkFqZ1pPSS1TakJYR1RBcWFHUm1ObXVqUkhyMUYyZFYtZEFvaVhONzNIX2RYVEhxUkZGUnpSUkVKbUR4QVFGNTNNUlVKM25HMl9SZmt4S3VoYUgyNU9UV2RubVh5WGVKOGZrVF9HM0ZTdUh2aEtIZ2pOTHE2Ukg5Sm02c2FfVlIxaFlXeGwwcU1oYnFBZG0yUGNzcVYzZFhwYXI5V1VETFdUNFhIcV9MTEw4a2xqV0NxamplSFM4R3N2WWVwZjZxVG8tc3JnMGpzRU9RRmR5TG1jZXY4ZEJOcXVn?oc=5",
       "source": "am730",
@@ -15183,12 +15264,6 @@
       "title": "甲亢哥坐開篷巴士學生哥瘋狂追車 同湯令山合唱獲鼓勵：你得㗎！ - 香港01",
       "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPdTJMenRsRkFkTjJ3bjdETWdJbmM5czVDM3JFWldKd25ib1NZRW9TdXNPanpmM0JFSlNiNGcyanBycHloYTZnYkRBbTdVd09vM0ZKcjM4NVlwT19pYUdkeklJa0FtR3ZKd3diU0czU2hsR2V5N2YtN0x0WWRfQWpkcHBSX3MtUVdrNzQ0WTc5bkY1UFRBTkdhMXRjc3lMV0xkSFJUNnFubEtHamlfTzlpRGVWRWJKdVdJUE5pVnpHUEZ2clktSjdUQXN0MkZXNFNreEt1eWd0RkZjc3FTa3VJdW5EbkpTdmYyOHREY2VscWJyTlptNmowQ0RYMkg5VGUyUjFnMWUyS1JCWm5reHFfX1BwOFJHWUNBQjdXazlmSE1IMkpLRWZUTFlPaUZac1R0cWZRRHN6VEI4eWdyRGxHR2QxRXgtVTRjS2FIa0lvSkl3ZkM2Y2J5VW5BNWNsNUFBd2h0ZVVNaXlUMkVE?oc=5",
       "source": "香港01",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "（有片）IShowSpeed尖沙咀模仿李小龍坐開篷巴士與湯令山合唱- 娛樂 - dotdotnews",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rb01qVnlaVTJfSk5ZR21iU1FIWEkyZVhGamRfNjhuMG9jUk5kZmJBcVF0bWMzeW5PY2Z5ZWNKLVdUX3FJeFVfOFA5SWVGclZqZl9qaC1zSjBXUlNtb0lsZWc5TktMWURLRGQzVWptdUlINkhBb1pZYjNR?oc=5",
-      "source": "dotdotnews",
       "date": "2026-12-18"
     }
   ],
